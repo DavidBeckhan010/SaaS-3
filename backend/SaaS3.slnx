@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SaaS3.Api/SaaS3.Api.csproj" />
+    <Project Path="src/SaaS3.BuildingBlocks/SaaS3.BuildingBlocks.csproj" />
+    <Project Path="src/SaaS3.Core/SaaS3.Core.csproj" />
+    <Project Path="src/SaaS3.Forms/SaaS3.Forms.csproj" />
+    <Project Path="src/SaaS3.Notifications/SaaS3.Notifications.csproj" />
+    <Project Path="src/SaaS3.Purchasing/SaaS3.Purchasing.csproj" />
+    <Project Path="src/SaaS3.RH/SaaS3.RH.csproj" />
+    <Project Path="src/SaaS3.Tasks/SaaS3.Tasks.csproj" />
+    <Project Path="src/SaaS3.Workflows/SaaS3.Workflows.csproj" />
+  </Folder>
+</Solution>
